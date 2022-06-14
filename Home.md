@@ -11,3 +11,8 @@ Downstream analyses include estimates of genome-wide heterozygosity from BAM fil
 ## Contact
 
 Email address: generode@nbis.se
+
+## Citation
+
+Kutschera VE, Kierczak M, van der Valk T, von Seth J, Dussex N, Lord E, Dehasque M, Stanton DWG, Emami P, Nystedt B, Dalén L, Díez-del-Molino D. GenErode: a bioinformatics pipeline to investigate genome erosion in endangered and extinct species. BMC Bioinformatics 23, 228 (2022). https://doi.org/10.1186/s12859-022-04757-0
+
