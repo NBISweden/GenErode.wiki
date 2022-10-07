@@ -10,7 +10,7 @@ Downstream analyses include estimates of genome-wide heterozygosity from BAM fil
 
 ## Contact
 
-Email address: generode@nbis.se
+For bug reports, comments or suggestions, please open an [issue](https://github.com/NBISweden/GenErode/issues) here on GitHub or reach out via [email](generode@nbis.se). 
 
 ## Citation
 
